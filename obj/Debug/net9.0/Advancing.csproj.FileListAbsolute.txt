@@ -1,0 +1,14 @@
+C:\Users\ronny\Desktop\Advancing\Advancing\bin\Debug\net9.0\Advancing.exe
+C:\Users\ronny\Desktop\Advancing\Advancing\bin\Debug\net9.0\Advancing.deps.json
+C:\Users\ronny\Desktop\Advancing\Advancing\bin\Debug\net9.0\Advancing.runtimeconfig.json
+C:\Users\ronny\Desktop\Advancing\Advancing\bin\Debug\net9.0\Advancing.dll
+C:\Users\ronny\Desktop\Advancing\Advancing\bin\Debug\net9.0\Advancing.pdb
+C:\Users\ronny\Desktop\Advancing\Advancing\obj\Debug\net9.0\Advancing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ronny\Desktop\Advancing\Advancing\obj\Debug\net9.0\Advancing.AssemblyInfoInputs.cache
+C:\Users\ronny\Desktop\Advancing\Advancing\obj\Debug\net9.0\Advancing.AssemblyInfo.cs
+C:\Users\ronny\Desktop\Advancing\Advancing\obj\Debug\net9.0\Advancing.csproj.CoreCompileInputs.cache
+C:\Users\ronny\Desktop\Advancing\Advancing\obj\Debug\net9.0\Advancing.dll
+C:\Users\ronny\Desktop\Advancing\Advancing\obj\Debug\net9.0\refint\Advancing.dll
+C:\Users\ronny\Desktop\Advancing\Advancing\obj\Debug\net9.0\Advancing.pdb
+C:\Users\ronny\Desktop\Advancing\Advancing\obj\Debug\net9.0\Advancing.genruntimeconfig.cache
+C:\Users\ronny\Desktop\Advancing\Advancing\obj\Debug\net9.0\ref\Advancing.dll
